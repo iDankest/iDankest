@@ -1,84 +1,119 @@
-<div align="left">
-<h2>  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExano1eWZlMmlpNzR3b2s3b3JsaDR3Y2ppaWliZHlyMXNvcW0xOW94aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/m0dmKBkncVETJv2h0S/giphy.gif" alt="Mano saludando" width="35" height="35">
-  ¡Hola! Soy Kilian</h2 >
-</div>
+<a href="https://idankest.dev/"><img src="./img/header.svg" width="100%" alt="Kilian Sánchez. Frontend Developer, IA y agentes, MCP, plugins, skills y Docker. Ilustración de un desarrollador trabajando de noche frente a la costa canaria"></a>
 
-![Header](./img/github-header-image.png)
-
-⚡ **Siempre curioso y en constante crecimiento.**
-
-[👨🏻‍💻 Mi Portfolio ⬅️](https://idankest.dev/)
-
-
-## 🐍 Contribuciones
-
-![github-contribution-grid-snake](https://raw.githubusercontent.com/iDankest/iDankest/main/img/snake.svg#gh-light-mode-only)
-![github-contribution-grid-snake](https://raw.githubusercontent.com/iDankest/iDankest/main/img/snake_dark.svg#gh-dark-mode-only)
-
-## 🛠️ Habilidades actuales:
-
-<p>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5" target="_blank"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"></a>
-  <a href="https://www.php.net/" target="_blank"><img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP"></a>
-  <a href="https://wordpress.org/" target="_blank"><img src="https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white" alt="WordPress"></a>
-  <a href="https://symfony.com/" target="_blank"><img src="https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white" alt="Symfony"></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"></a>
-  <a href="https://tailwindcss.com/" target="_blank"><img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
-  <a href="https://github.com/" target="_blank"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-    <a href="https://www.notion.so/"><img src="https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"></a>
+<p align="center">
+  <a href="https://idankest.dev/"><img src="./img/badges/web.svg" height="34" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/dankest/"><img src="./img/badges/linkedin.svg" height="34" alt="LinkedIn"></a>
+  <a href="mailto:kilijes@gmail.com"><img src="./img/badges/email.svg" height="34" alt="Email"></a>
 </p>
 
-## 🌱 Actualmente aprendiendo:
+## 👋 ¡Hola! Soy Kilian
+
+Desarrollador web desde Canarias. Lo mío es el **frontend**, pero últimamente paso buena parte del día haciendo que la IA trabaje de verdad: **agentes**, **servidores MCP**, **plugins y skills** para Claude Code y automatizaciones.
+
+- 💼 Trabajo en **Keytrends** con Next.js, GraphQL y automatizaciones con IA.
+- 🖥️ Tengo **mi propio servidor** con Ubuntu y Docker, donde alojo mis proyectos y varios mundos de Minecraft.
+- 🎓 Formado en **Full Stack + IA** en Ironhack, y antes en Reboot Academy y 42 Málaga.
+
+## 🚀 En lo que he estado trabajando
+
+| Proyecto | Qué es | Hecho con |
+| :-- | :-- | :-- |
+| **[Afterwords](https://github.com/iDankest/afterwords)** | Mensajes de WhatsApp programados y un asistente de IA que lee lo que te llega, todo en tu propio servidor | Nuxt · Hono · Redis · Docker |
+| **[Keytrends SEO MCP](https://github.com/iDankest/keytrends-seo-mcp)** | Servidor MCP que da a los agentes de IA datos reales de Google Search Console | TypeScript · MCP |
+| **[Keytrends WordPress MCP](https://github.com/iDankest/keytrends-wp-mcp)** | Servidor MCP para que un agente gestione borradores y programe posts en WordPress | TypeScript · MCP |
+| **[PrismaCrawler 2.0](https://prismacrawler-garden.vercel.app)** | Un roguelike y un jardín idle con IA, bot de Discord y automatizaciones | Nuxt · Phaser · Go · FastAPI |
+| **Reelify** | Grabadora de pantalla nativa para macOS, con una IA que escribe el post mientras exportas | Swift · Rust |
+| **VoicePrompt** | Hablas en español y pega un prompt en inglés, sin salir del editor | Swift · FastAPI · Ollama |
+| **[Orbix](https://github.com/iDankest/Orbix)** | Datos espaciales en tiempo real con un asistente de IA | React · Gemini |
+
+Hay más en **[idankest.dev](https://idankest.dev/)**.
+
+## 🛠️ Con qué trabajo
+
+**IA y agentes**
 
 <p>
-  <a href="https://astro.build/" target="_blank"><img src="https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white" alt="Astro"></a>
-  <a href="https://vite.dev/" target="_blank"><img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
-  <a href="https://vuejs.org/" target="_blank"><img src="https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D" alt="Vue.js"></a>
-  <a href="https://vuetifyjs.com/" target="_blank"><img src="https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF" alt="Vuetify"></a>
+  <img src="./img/badges/claude-code.svg" height="34" alt="Claude Code">
+  <img src="./img/badges/codex.svg" height="34" alt="Codex">
+  <img src="./img/badges/opencode.svg" height="34" alt="OpenCode">
+  <img src="./img/badges/agentes.svg" height="34" alt="Agentes IA">
+  <img src="./img/badges/mcp.svg" height="34" alt="MCP">
+  <img src="./img/badges/plugins.svg" height="34" alt="Plugins">
+  <img src="./img/badges/skills.svg" height="34" alt="Skills">
+  <img src="./img/badges/rag.svg" height="34" alt="RAG">
+  <img src="./img/badges/gemini.svg" height="34" alt="Gemini">
+  <img src="./img/badges/ollama.svg" height="34" alt="Ollama">
+  <img src="./img/badges/n8n.svg" height="34" alt="n8n">
 </p>
 
----
+**Frontend**
+
+<p>
+  <img src="./img/badges/vue.svg" height="34" alt="Vue">
+  <img src="./img/badges/nuxt.svg" height="34" alt="Nuxt">
+  <img src="./img/badges/astro.svg" height="34" alt="Astro">
+  <img src="./img/badges/react.svg" height="34" alt="React">
+  <img src="./img/badges/nextjs.svg" height="34" alt="Next.js">
+  <img src="./img/badges/typescript.svg" height="34" alt="TypeScript">
+  <img src="./img/badges/javascript.svg" height="34" alt="JavaScript">
+  <img src="./img/badges/tailwind.svg" height="34" alt="Tailwind CSS">
+  <img src="./img/badges/threejs.svg" height="34" alt="Three.js">
+  <img src="./img/badges/gsap.svg" height="34" alt="GSAP">
+  <img src="./img/badges/html.svg" height="34" alt="HTML5">
+  <img src="./img/badges/css.svg" height="34" alt="CSS">
+</p>
+
+**Backend y apps**
+
+<p>
+  <img src="./img/badges/node.svg" height="34" alt="Node.js">
+  <img src="./img/badges/hono.svg" height="34" alt="Hono">
+  <img src="./img/badges/go.svg" height="34" alt="Go">
+  <img src="./img/badges/python.svg" height="34" alt="Python">
+  <img src="./img/badges/fastapi.svg" height="34" alt="FastAPI">
+  <img src="./img/badges/graphql.svg" height="34" alt="GraphQL">
+  <img src="./img/badges/prisma.svg" height="34" alt="Prisma">
+  <img src="./img/badges/php.svg" height="34" alt="PHP">
+  <img src="./img/badges/symfony.svg" height="34" alt="Symfony">
+  <img src="./img/badges/wordpress.svg" height="34" alt="WordPress">
+  <img src="./img/badges/swift.svg" height="34" alt="Swift">
+  <img src="./img/badges/rust.svg" height="34" alt="Rust">
+</p>
+
+**Servidor, datos y herramientas**
+
+<p>
+  <img src="./img/badges/docker.svg" height="34" alt="Docker">
+  <img src="./img/badges/ubuntu.svg" height="34" alt="Ubuntu Server">
+  <img src="./img/badges/tailscale.svg" height="34" alt="Tailscale">
+  <img src="./img/badges/github-actions.svg" height="34" alt="GitHub Actions">
+  <img src="./img/badges/postgresql.svg" height="34" alt="PostgreSQL">
+  <img src="./img/badges/redis.svg" height="34" alt="Redis">
+  <img src="./img/badges/mysql.svg" height="34" alt="MySQL">
+  <img src="./img/badges/git.svg" height="34" alt="Git">
+  <img src="./img/badges/figma.svg" height="34" alt="Figma">
+  <img src="./img/badges/notion.svg" height="34" alt="Notion">
+</p>
 
 ## 🤔 ¿Sabías que...?
 
+- Concibo la programación como un gran acertijo. Disfruto desentrañando problemas hasta dar con la solución más elegante y efectiva.
+- Mi verdadera pasión es el **frontend**: interfaces atractivas, pero también intuitivas y memorables.
+- Empecé en 2023 y sigo disfrutando cada paso del aprendizaje. 😊
 
-* Concibo la programación como un gran acertijo. Disfruto desentrañando problemas hasta dar con la solución más elegante y efectiva.
-* Mi verdadera pasión es el **frontend**. Me fascina dar vida a ideas creando interfaces que no solo sean visualmente atractivas, sino también intuitivas y memorables para el usuario.
-* Aunque llevo poco más de dos años en este mundo, ¡estoy disfrutando cada paso del proceso de aprendizaje! 😊
+## 🐍 Contribuciones
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iDankest/iDankest/main/img/snake_dark.svg">
+  <img src="https://raw.githubusercontent.com/iDankest/iDankest/main/img/snake.svg" width="100%" alt="Serpiente recorriendo mis contribuciones en GitHub">
+</picture>
 
-## 📫 ¿Quieres saber más o colaborar?
+## 🎧 Música
 
-- Puedes enviarme un correo a: [kilianjs@gmail.com](mailto:kilianjs@gmail.com)
-- ¡Me encantaría escuchar consejos, ideas o colaborar en proyectos interesantes!
+<p align="center">
+  <a href="https://open.spotify.com/user/11158627011"><img src="./img/spotify.svg" width="520" alt="Mi Spotify"></a>
+</p>
 
----
+## 📫 ¿Hablamos?
 
-<div align="center">
-  <table border="0" cellpadding="10" cellspacing="0">
-    <tr>
-      <td align="right" valign="middle">
-        <h6>Música</h6>
-      </td>
-      <td align="left" valign="middle">
-        <a href="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=11158627011&redirect=true">
-          <img src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=11158627011&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=636085&bar_color_cover=false" alt="Mi Perfil de Spotify" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-
-## Contacto:
-
-<div align="center">
-  <a href="https://github.com/idankest" target="_blank">
-    <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="github" />
-  </a>
-  <a href="https://linkedin.com/in/dankest" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-</div>
+¡Me encantaría escuchar consejos, ideas o colaborar en proyectos interesantes! Escríbeme a [kilijes@gmail.com](mailto:kilijes@gmail.com).
