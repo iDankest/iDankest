@@ -111,7 +111,7 @@ Hay más en **[idankest.dev](https://idankest.dev/)**.
 ## 🎧 Música
 
 <p align="center">
-  <a href="https://open.spotify.com/user/11158627011"><img src="./img/spotify.svg" width="520" alt="Mi Spotify"></a>
+  <a href="https://open.spotify.com/user/11158627011"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=11158627011&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=true&profanity=true&hide_remaster=false&mode=dark&bar_color=7eb67c&bar_color_cover=true" alt="Lo que estoy escuchando en Spotify"></a>
 </p>
 
 ## 📫 ¿Hablamos?
