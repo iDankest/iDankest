@@ -1,4 +1,4 @@
-<a href="https://idankest.dev/"><img src="./img/header.webp" width="100%" alt="Kilian Sánchez, Frontend Developer. Ilustración de un desarrollador trabajando de noche frente a la costa canaria"></a>
+<a href="https://idankest.dev/"><img src="./img/header.svg" width="100%" alt="Kilian Sánchez. Frontend Developer, IA y agentes, MCP, plugins, skills y Docker. Ilustración de un desarrollador trabajando de noche frente a la costa canaria"></a>
 
 <p align="center">
   <a href="https://idankest.dev/"><img src="./img/badges/web.svg" height="34" alt="Portfolio"></a>
