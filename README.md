@@ -10,7 +10,7 @@
 
 Desarrollador web desde Canarias. Lo mío es el **frontend**, pero últimamente paso buena parte del día haciendo que la IA trabaje de verdad: **agentes**, **servidores MCP**, **plugins y skills** para Claude Code y automatizaciones.
 
-- 💼 Trabajo en **Keytrends** con Next.js, GraphQL y automatizaciones con IA.
+- 💼 He trabajado en **Keytrends** con Next.js, GraphQL y automatizaciones con IA. Disponible para nuevos proyectos.
 - 🖥️ Tengo **mi propio servidor** con Ubuntu y Docker, donde alojo mis proyectos y varios mundos de Minecraft.
 - 🎓 Formado en **Full Stack + IA** en Ironhack, y antes en Reboot Academy y 42 Málaga.
 
